@@ -1,0 +1,16 @@
+# dades (massa grans; es descarreguen de Roboflow, vegeu README)
+data/
+paquete_gpu.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+src/
+
+# material intern de preparació (no forma part del lliurament)
+presentacio/
+EXPLICACION_PROYECTO.pdf
+PASSOS_FINALS.md
+docs/
+revision_intermedia/CHULETA_PREGUNTAS.md
+yolo/HANDOFF_CLAUDE_GPU.md
+MEMORIA.docx
